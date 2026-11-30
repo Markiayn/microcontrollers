@@ -1,0 +1,49 @@
+<circuit version="1.1.0-SR2" rev="2224" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="PIC16F877A" idLabPos="-6,-14" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="4 MHz" Program="lab_9_volt.hex" Auto_Load="true" saveEepr="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" varList="PORTA,PORTB,PORTC,PORTD,TRISB,TRISD" SerialMon="-1" />
+
+<item itemtype="Rail" CircId="VMCLR" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,8" rotation="0" hflip="1" vflip="1" label="VMCLR" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R0" mainComp="false" Show_id="false" Show_Val="true" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="R0" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Potentiometer" CircId="RV1" mainComp="false" Show_id="true" Show_Val="true" Pos="-120,-56" rotation="0" hflip="1" vflip="1" label="RV1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" Value_Ohm="2300 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Rail" CircId="RV1V" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-96" rotation="0" hflip="1" vflip="1" label="RV1V" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="RV1G" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-24" rotation="0" hflip="1" vflip="1" label="RV1G" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Hd44780" CircId="LCD1" mainComp="false" Show_id="true" Show_Val="false" Pos="120,-96" rotation="0" hflip="1" vflip="1" label="LM016L" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Connector" uid="connector1" startpinid="VMCLR-outnod" endpinid="R0-lPin" pointList="-80,8,-72,8" />
+
+<item itemtype="Connector" uid="connector2" startpinid="R0-rPin" endpinid="p16F877-1-MCLR" pointList="-40,8,-8,8" />
+
+<item itemtype="Connector" uid="connector3" startpinid="RV1V-outnod" endpinid="RV1-PinA" pointList="-152,-96,-136,-96,-136,-56" />
+
+<item itemtype="Connector" uid="connector4" startpinid="RV1-PinB" endpinid="RV1G-Gnd" pointList="-104,-56,-72,-56,-72,-40" />
+
+<item itemtype="Connector" uid="connector5" startpinid="RV1-PinM" endpinid="p16F877-1-PORTA0" pointList="-120,-40,-8,-40,-8,16" />
+
+<item itemtype="Connector" uid="connector6" startpinid="p16F877-1-PORTB0" endpinid="LCD1-PinRS" pointList="56,64,136,64,136,-88" />
+
+<item itemtype="Connector" uid="connector7" startpinid="p16F877-1-PORTB1" endpinid="LCD1-PinRW" pointList="56,56,144,56,144,-88" />
+
+<item itemtype="Connector" uid="connector8" startpinid="p16F877-1-PORTB2" endpinid="LCD1-PinEn" pointList="56,48,152,48,152,-88" />
+
+<item itemtype="Connector" uid="connector9" startpinid="p16F877-1-PORTD0" endpinid="LCD1-dataPin0" pointList="-8,152,-16,152,-16,176,160,176,160,-88" />
+
+<item itemtype="Connector" uid="connector10" startpinid="p16F877-1-PORTD1" endpinid="LCD1-dataPin1" pointList="-8,160,-24,160,-24,184,168,184,168,-88" />
+
+<item itemtype="Connector" uid="connector11" startpinid="p16F877-1-PORTD2" endpinid="LCD1-dataPin2" pointList="56,160,176,160,176,-88" />
+
+<item itemtype="Connector" uid="connector12" startpinid="p16F877-1-PORTD3" endpinid="LCD1-dataPin3" pointList="56,152,184,152,184,-88" />
+
+<item itemtype="Connector" uid="connector13" startpinid="p16F877-1-PORTD4" endpinid="LCD1-dataPin4" pointList="56,112,192,112,192,-88" />
+
+<item itemtype="Connector" uid="connector14" startpinid="p16F877-1-PORTD5" endpinid="LCD1-dataPin5" pointList="56,104,200,104,200,-88" />
+
+<item itemtype="Connector" uid="connector15" startpinid="p16F877-1-PORTD6" endpinid="LCD1-dataPin6" pointList="56,96,208,96,208,-88" />
+
+<item itemtype="Connector" uid="connector16" startpinid="p16F877-1-PORTD7" endpinid="LCD1-dataPin7" pointList="56,88,216,88,216,-88" />
+
+</circuit>
