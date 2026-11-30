@@ -1,0 +1,53 @@
+<circuit version="1.1.0-SR2" rev="2224" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="PIC16F877A" idLabPos="-6,-14" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="4 MHz" Program="lab_14.hex" Auto_Load="true" saveEepr="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" varList="PORTB,TRISB" SerialMon="-1" />
+
+<item itemtype="Rail" CircId="VMCLR" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,8" rotation="0" hflip="1" vflip="1" label="VMCLR" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R0" mainComp="false" Show_id="false" Show_Val="true" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="R0" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Hd44780" CircId="LCD1" mainComp="false" Show_id="true" Show_Val="false" Pos="120,-96" rotation="0" hflip="1" vflip="1" label="LM016L" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Node" CircId="NDQ" mainComp="false" Pos="96,-184" />
+
+<item itemtype="Resistor" CircId="RPU" mainComp="false" Show_id="false" Show_Val="true" Pos="96,-208" rotation="90" hflip="1" vflip="1" label="RPU" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Rail" CircId="VDQ" mainComp="false" Show_id="false" Show_Val="false" Pos="80,-224" rotation="0" hflip="1" vflip="1" label="VDQ" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="DS18B20" CircId="U2" mainComp="false" Show_id="true" Show_Val="true" Pos="168,-192" rotation="0" hflip="1" vflip="1" label="DS18B20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ROM="28 5E 14 62 DC 00 00 75 " Temp="24 °C" TempInc="0.5 °C" />
+
+<item itemtype="Connector" uid="connector1" startpinid="VMCLR-outnod" endpinid="R0-lPin" pointList="-80,8,-72,8" />
+
+<item itemtype="Connector" uid="connector2" startpinid="R0-rPin" endpinid="p16F877-1-MCLR" pointList="-40,8,-8,8" />
+
+<item itemtype="Connector" uid="connector3" startpinid="p16F877-1-PORTB0" endpinid="LCD1-PinRS" pointList="56,64,136,64,136,-88" />
+
+<item itemtype="Connector" uid="connector4" startpinid="p16F877-1-PORTB1" endpinid="LCD1-PinRW" pointList="56,56,144,56,144,-88" />
+
+<item itemtype="Connector" uid="connector5" startpinid="p16F877-1-PORTB2" endpinid="LCD1-PinEn" pointList="56,48,152,48,152,-88" />
+
+<item itemtype="Connector" uid="connector6" startpinid="p16F877-1-PORTD0" endpinid="LCD1-dataPin0" pointList="-8,152,-16,152,-16,176,160,176,160,-88" />
+
+<item itemtype="Connector" uid="connector7" startpinid="p16F877-1-PORTD1" endpinid="LCD1-dataPin1" pointList="-8,160,-24,160,-24,184,168,184,168,-88" />
+
+<item itemtype="Connector" uid="connector8" startpinid="p16F877-1-PORTD2" endpinid="LCD1-dataPin2" pointList="56,160,176,160,176,-88" />
+
+<item itemtype="Connector" uid="connector9" startpinid="p16F877-1-PORTD3" endpinid="LCD1-dataPin3" pointList="56,152,184,152,184,-88" />
+
+<item itemtype="Connector" uid="connector10" startpinid="p16F877-1-PORTD4" endpinid="LCD1-dataPin4" pointList="56,112,192,112,192,-88" />
+
+<item itemtype="Connector" uid="connector11" startpinid="p16F877-1-PORTD5" endpinid="LCD1-dataPin5" pointList="56,104,200,104,200,-88" />
+
+<item itemtype="Connector" uid="connector12" startpinid="p16F877-1-PORTD6" endpinid="LCD1-dataPin6" pointList="56,96,208,96,208,-88" />
+
+<item itemtype="Connector" uid="connector13" startpinid="p16F877-1-PORTD7" endpinid="LCD1-dataPin7" pointList="56,88,216,88,216,-88" />
+
+<item itemtype="Connector" uid="connector14" startpinid="p16F877-1-PORTB7" endpinid="NDQ-0" pointList="56,8,96,8,96,-184" />
+
+<item itemtype="Connector" uid="connector15" startpinid="VDQ-outnod" endpinid="RPU-lPin" pointList="96,-224,96,-224" />
+
+<item itemtype="Connector" uid="connector16" startpinid="RPU-rPin" endpinid="NDQ-1" pointList="96,-192,96,-184" />
+
+<item itemtype="Connector" uid="connector17" startpinid="NDQ-2" endpinid="U2-inPin" pointList="96,-184,132,-184" />
+
+</circuit>

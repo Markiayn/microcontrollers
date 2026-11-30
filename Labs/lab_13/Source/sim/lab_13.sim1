@@ -1,0 +1,29 @@
+<circuit version="1.1.0-SR2" rev="2224" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="PIC16F877A" idLabPos="-6,-14" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="4 MHz" Program="lab_13.hex" Auto_Load="true" saveEepr="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" varList="PORTB,TRISB" SerialMon="-1" />
+
+<item itemtype="Rail" CircId="VMCLR" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,8" rotation="0" hflip="1" vflip="1" label="VMCLR" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R0" mainComp="false" Show_id="false" Show_Val="true" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="R0" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Node" CircId="NDQ" mainComp="false" Pos="112,24" />
+
+<item itemtype="Resistor" CircId="RPU" mainComp="false" Show_id="false" Show_Val="true" Pos="112,0" rotation="90" hflip="1" vflip="1" label="RPU" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="4.7 kΩ" />
+
+<item itemtype="Rail" CircId="VDQ" mainComp="false" Show_id="false" Show_Val="false" Pos="96,-16" rotation="0" hflip="1" vflip="1" label="VDQ" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="DS18B20" CircId="U2" mainComp="false" Show_id="true" Show_Val="true" Pos="184,16" rotation="0" hflip="1" vflip="1" label="DS18B20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ROM="28 5E 14 62 DC 00 00 75 " Temp="22 °C" TempInc="0.5 °C" />
+
+<item itemtype="Connector" uid="connector1" startpinid="VMCLR-outnod" endpinid="R0-lPin" pointList="-80,8,-72,8" />
+
+<item itemtype="Connector" uid="connector2" startpinid="R0-rPin" endpinid="p16F877-1-MCLR" pointList="-40,8,-8,8" />
+
+<item itemtype="Connector" uid="connector3" startpinid="p16F877-1-PORTB5" endpinid="NDQ-0" pointList="56,24,112,24,112,24" />
+
+<item itemtype="Connector" uid="connector4" startpinid="VDQ-outnod" endpinid="RPU-lPin" pointList="112,-16,112,-16" />
+
+<item itemtype="Connector" uid="connector5" startpinid="RPU-rPin" endpinid="NDQ-1" pointList="112,16,112,24" />
+
+<item itemtype="Connector" uid="connector6" startpinid="NDQ-2" endpinid="U2-inPin" pointList="112,24,148,24" />
+
+</circuit>
