@@ -1,0 +1,141 @@
+<circuit version="1.1.0-SR2" rev="2224" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="PIC16F877A" idLabPos="-6,-14" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="4 MHz" Program="lab_10.hex" Auto_Load="true" saveEepr="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" varList="PORTA,PORTB,PORTC,PORTD,TRISB,TRISD" SerialMon="-1" />
+
+<item itemtype="Rail" CircId="VMCLR" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,8" rotation="0" hflip="1" vflip="1" label="VMCLR" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R0" mainComp="false" Show_id="false" Show_Val="true" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="R0" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Potentiometer" CircId="RV1" mainComp="false" Show_id="true" Show_Val="true" Pos="-120,-56" rotation="0" hflip="1" vflip="1" label="RV1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" Value_Ohm="200 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Rail" CircId="RV1V" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-96" rotation="0" hflip="1" vflip="1" label="RV1V" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="RV1G" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-24" rotation="0" hflip="1" vflip="1" label="RV1G" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Hd44780" CircId="LCD1" mainComp="false" Show_id="true" Show_Val="false" Pos="120,-96" rotation="0" hflip="1" vflip="1" label="LM016L" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="KeyPad" CircId="KP1" mainComp="false" Show_id="true" Show_Val="false" Pos="-216,200" rotation="0" hflip="1" vflip="1" label="KEYPAD" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="Resistor" CircId="RCOL1" mainComp="false" Show_id="false" Show_Val="true" Pos="-216,328" rotation="90" hflip="1" vflip="1" label="RCOL1" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="RCOL2" mainComp="false" Show_id="false" Show_Val="true" Pos="-200,328" rotation="90" hflip="1" vflip="1" label="RCOL2" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="RCOL3" mainComp="false" Show_id="false" Show_Val="true" Pos="-184,328" rotation="90" hflip="1" vflip="1" label="RCOL3" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Node" CircId="NR0" mainComp="false" Pos="-120,208" />
+
+<item itemtype="Resistor" CircId="RROW0" mainComp="false" Show_id="false" Show_Val="true" Pos="-120,272" rotation="90" hflip="1" vflip="1" label="RROW0" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Ground" CircId="GROW0" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,312" rotation="0" hflip="1" vflip="1" label="GROW0" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Node" CircId="NR1" mainComp="false" Pos="-128,224" />
+
+<item itemtype="Resistor" CircId="RROW1" mainComp="false" Show_id="false" Show_Val="false" Pos="-128,304" rotation="90" hflip="1" vflip="1" label="RROW1" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Ground" CircId="GROW1" mainComp="false" Show_id="false" Show_Val="false" Pos="-128,344" rotation="0" hflip="1" vflip="1" label="GROW1" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Node" CircId="NR2" mainComp="false" Pos="-136,240" />
+
+<item itemtype="Resistor" CircId="RROW2" mainComp="false" Show_id="false" Show_Val="false" Pos="-136,336" rotation="90" hflip="1" vflip="1" label="RROW2" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Ground" CircId="GROW2" mainComp="false" Show_id="false" Show_Val="false" Pos="-136,376" rotation="0" hflip="1" vflip="1" label="GROW2" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Node" CircId="NR3" mainComp="false" Pos="-144,256" />
+
+<item itemtype="Resistor" CircId="RROW3" mainComp="false" Show_id="false" Show_Val="false" Pos="-144,368" rotation="90" hflip="1" vflip="1" label="RROW3" idLabPos="-16,-24" labelrot="0" valLabPos="8,-4" valLabRot="0" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Ground" CircId="GROW3" mainComp="false" Show_id="false" Show_Val="false" Pos="-144,408" rotation="0" hflip="1" vflip="1" label="GROW3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Resistor" CircId="RPORTB4" mainComp="false" Show_id="false" Show_Val="false" Pos="360,-136" rotation="0" hflip="1" vflip="1" label="RPORTB4" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="DPORTB4" mainComp="false" Show_id="true" Show_Val="false" Pos="408,-136" rotation="0" hflip="1" vflip="1" label="LED-RED" idLabPos="14,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="RPORTB5" mainComp="false" Show_id="false" Show_Val="false" Pos="360,-152" rotation="0" hflip="1" vflip="1" label="RPORTB5" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="DPORTB5" mainComp="false" Show_id="true" Show_Val="false" Pos="408,-152" rotation="0" hflip="1" vflip="1" label="LED-GREEN" idLabPos="14,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="0.6 Ω" />
+
+<item itemtype="Connector" uid="connector1" startpinid="VMCLR-outnod" endpinid="R0-lPin" pointList="-80,8,-72,8" />
+
+<item itemtype="Connector" uid="connector2" startpinid="R0-rPin" endpinid="p16F877-1-MCLR" pointList="-40,8,-8,8" />
+
+<item itemtype="Connector" uid="connector3" startpinid="RV1V-outnod" endpinid="RV1-PinA" pointList="-152,-96,-136,-96,-136,-56" />
+
+<item itemtype="Connector" uid="connector4" startpinid="RV1-PinB" endpinid="RV1G-Gnd" pointList="-104,-56,-72,-56,-72,-40" />
+
+<item itemtype="Connector" uid="connector5" startpinid="RV1-PinM" endpinid="p16F877-1-PORTA0" pointList="-120,-40,-8,-40,-8,16" />
+
+<item itemtype="Connector" uid="connector6" startpinid="p16F877-1-PORTB0" endpinid="LCD1-PinRS" pointList="56,64,136,64,136,-88" />
+
+<item itemtype="Connector" uid="connector7" startpinid="p16F877-1-PORTB1" endpinid="LCD1-PinRW" pointList="56,56,144,56,144,-88" />
+
+<item itemtype="Connector" uid="connector8" startpinid="p16F877-1-PORTB2" endpinid="LCD1-PinEn" pointList="56,48,152,48,152,-88" />
+
+<item itemtype="Connector" uid="connector9" startpinid="p16F877-1-PORTD0" endpinid="LCD1-dataPin0" pointList="-8,152,-16,152,-16,176,160,176,160,-88" />
+
+<item itemtype="Connector" uid="connector10" startpinid="p16F877-1-PORTD1" endpinid="LCD1-dataPin1" pointList="-8,160,-24,160,-24,184,168,184,168,-88" />
+
+<item itemtype="Connector" uid="connector11" startpinid="p16F877-1-PORTD2" endpinid="LCD1-dataPin2" pointList="56,160,176,160,176,-88" />
+
+<item itemtype="Connector" uid="connector12" startpinid="p16F877-1-PORTD3" endpinid="LCD1-dataPin3" pointList="56,152,184,152,184,-88" />
+
+<item itemtype="Connector" uid="connector13" startpinid="p16F877-1-PORTD4" endpinid="LCD1-dataPin4" pointList="56,112,192,112,192,-88" />
+
+<item itemtype="Connector" uid="connector14" startpinid="p16F877-1-PORTD5" endpinid="LCD1-dataPin5" pointList="56,104,200,104,200,-88" />
+
+<item itemtype="Connector" uid="connector15" startpinid="p16F877-1-PORTD6" endpinid="LCD1-dataPin6" pointList="56,96,208,96,208,-88" />
+
+<item itemtype="Connector" uid="connector16" startpinid="p16F877-1-PORTD7" endpinid="LCD1-dataPin7" pointList="56,88,216,88,216,-88" />
+
+<item itemtype="Connector" uid="connector17" startpinid="KP1-Pin4" endpinid="RCOL1-lPin" pointList="-216,272,-216,312" />
+
+<item itemtype="Connector" uid="connector18" startpinid="RCOL1-rPin" endpinid="p16F877-1-PORTC2" pointList="-216,344,-216,320,-48,320,-48,136,-8,136" />
+
+<item itemtype="Connector" uid="connector19" startpinid="KP1-Pin5" endpinid="RCOL2-lPin" pointList="-200,272,-200,312" />
+
+<item itemtype="Connector" uid="connector20" startpinid="RCOL2-rPin" endpinid="p16F877-1-PORTC1" pointList="-200,344,-200,328,-40,328,-40,128,-8,128" />
+
+<item itemtype="Connector" uid="connector21" startpinid="KP1-Pin6" endpinid="RCOL3-lPin" pointList="-184,272,-184,312" />
+
+<item itemtype="Connector" uid="connector22" startpinid="RCOL3-rPin" endpinid="p16F877-1-PORTC0" pointList="-184,344,-184,336,-32,336,-32,120,-8,120" />
+
+<item itemtype="Connector" uid="connector23" startpinid="KP1-Pin0" endpinid="NR0-0" pointList="-168,208,-120,208" />
+
+<item itemtype="Connector" uid="connector24" startpinid="NR0-1" endpinid="RROW0-lPin" pointList="-120,208,-120,256" />
+
+<item itemtype="Connector" uid="connector25" startpinid="RROW0-rPin" endpinid="GROW0-Gnd" pointList="-120,288,-120,296" />
+
+<item itemtype="Connector" uid="connector26" startpinid="NR0-2" endpinid="p16F877-1-PORTC4" pointList="-120,208,-116,208,-116,200,80,200,80,144,56,144" />
+
+<item itemtype="Connector" uid="connector27" startpinid="KP1-Pin1" endpinid="NR1-0" pointList="-168,224,-128,224" />
+
+<item itemtype="Connector" uid="connector28" startpinid="NR1-1" endpinid="RROW1-lPin" pointList="-128,224,-128,288" />
+
+<item itemtype="Connector" uid="connector29" startpinid="RROW1-rPin" endpinid="GROW1-Gnd" pointList="-128,320,-128,328" />
+
+<item itemtype="Connector" uid="connector30" startpinid="NR1-2" endpinid="p16F877-1-PORTC5" pointList="-128,224,-124,224,-124,208,88,208,88,136,56,136" />
+
+<item itemtype="Connector" uid="connector31" startpinid="KP1-Pin2" endpinid="NR2-0" pointList="-168,240,-136,240" />
+
+<item itemtype="Connector" uid="connector32" startpinid="NR2-1" endpinid="RROW2-lPin" pointList="-136,240,-136,320" />
+
+<item itemtype="Connector" uid="connector33" startpinid="RROW2-rPin" endpinid="GROW2-Gnd" pointList="-136,352,-136,360" />
+
+<item itemtype="Connector" uid="connector34" startpinid="NR2-2" endpinid="p16F877-1-PORTC6" pointList="-136,240,-132,240,-132,216,96,216,96,128,56,128" />
+
+<item itemtype="Connector" uid="connector35" startpinid="KP1-Pin3" endpinid="NR3-0" pointList="-168,256,-144,256" />
+
+<item itemtype="Connector" uid="connector36" startpinid="NR3-1" endpinid="RROW3-lPin" pointList="-144,256,-144,352" />
+
+<item itemtype="Connector" uid="connector37" startpinid="RROW3-rPin" endpinid="GROW3-Gnd" pointList="-144,384,-144,392" />
+
+<item itemtype="Connector" uid="connector38" startpinid="NR3-2" endpinid="p16F877-1-PORTC7" pointList="-144,256,-140,256,-140,224,104,224,104,120,56,120" />
+
+<item itemtype="Connector" uid="connector39" startpinid="p16F877-1-PORTB4" endpinid="RPORTB4-lPin" pointList="56,32,80,32,80,-136,344,-136" />
+
+<item itemtype="Connector" uid="connector40" startpinid="RPORTB4-rPin" endpinid="DPORTB4-lPin" pointList="376,-136,392,-136" />
+
+<item itemtype="Connector" uid="connector41" startpinid="p16F877-1-PORTB5" endpinid="RPORTB5-lPin" pointList="56,24,72,24,72,-152,344,-152" />
+
+<item itemtype="Connector" uid="connector42" startpinid="RPORTB5-rPin" endpinid="DPORTB5-lPin" pointList="376,-152,392,-152" />
+
+</circuit>
