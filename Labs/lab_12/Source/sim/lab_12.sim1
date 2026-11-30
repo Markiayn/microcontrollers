@@ -1,0 +1,31 @@
+<circuit version="1.1.0-SR2" rev="2224" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="PIC16F877A" idLabPos="-6,-14" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="4 MHz" Program="lab_12.hex" Auto_Load="true" saveEepr="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" varList="ADRESH,ADRESL,TXREG,TXSTA,RCSTA" SerialMon="-1" />
+
+<item itemtype="Rail" CircId="VMCLR" mainComp="false" Show_id="false" Show_Val="false" Pos="-96,8" rotation="0" hflip="1" vflip="1" label="VMCLR" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R0" mainComp="false" Show_id="false" Show_Val="true" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="R0" idLabPos="-16,-24" labelrot="0" valLabPos="-12,7" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Potentiometer" CircId="RV1" mainComp="false" Show_id="true" Show_Val="true" Pos="-120,-56" rotation="0" hflip="1" vflip="1" label="RV1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Resistance" Resistance="1 kΩ" Value_Ohm="400 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Rail" CircId="RV1V" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-96" rotation="0" hflip="1" vflip="1" label="RV1V" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" ShowProp="Voltage" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="RV1G" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-24" rotation="0" hflip="1" vflip="1" label="RV1G" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="SerialPort" CircId="Term1" mainComp="false" Show_id="true" Show_Val="false" Pos="216,124" rotation="0" hflip="1" vflip="1" label="COM10 -> PuTTY (COM11)" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Auto="false" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="Connector" uid="connector1" startpinid="VMCLR-outnod" endpinid="R0-lPin" pointList="-80,8,-72,8" />
+
+<item itemtype="Connector" uid="connector2" startpinid="R0-rPin" endpinid="p16F877-1-MCLR" pointList="-40,8,-8,8" />
+
+<item itemtype="Connector" uid="connector3" startpinid="RV1V-outnod" endpinid="RV1-PinA" pointList="-152,-96,-136,-96,-136,-56" />
+
+<item itemtype="Connector" uid="connector4" startpinid="RV1-PinB" endpinid="RV1G-Gnd" pointList="-104,-56,-72,-56,-72,-40" />
+
+<item itemtype="Connector" uid="connector5" startpinid="RV1-PinM" endpinid="p16F877-1-PORTA0" pointList="-120,-40,-8,-40,-8,16" />
+
+<item itemtype="Connector" uid="connector6" startpinid="Term1-pin0" endpinid="p16F877-1-PORTC7" pointList="192,116,176,116,176,120,56,120" />
+
+<item itemtype="Connector" uid="connector7" startpinid="p16F877-1-PORTC6" endpinid="Term1-pin1" pointList="56,128,168,128,168,132,192,132" />
+
+</circuit>
